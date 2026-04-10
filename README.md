@@ -1,8 +1,8 @@
 ## [UNITY 3D] Duwing: 듀윙
 ## 1. 소개
-<img width="2560" height="1440" alt="10" src="https://github.com/user-attachments/assets/94f11586-9a08-47b2-8c3a-55f8a621cc3a" />
-<img width="2560" height="1440" alt="6" src="https://github.com/user-attachments/assets/82b1b27f-8ccf-4dbe-89eb-773e156e83e1" />
-<img width="1920" height="1080" alt="2026-03-19 17 31 40" src="https://github.com/user-attachments/assets/bab430af-66fa-48b2-a8a8-70063c948f86" />
+![d3](https://github.com/user-attachments/assets/13874215-fd32-495c-b8c3-969a3518d184)
+![d2](https://github.com/user-attachments/assets/d7c7b4bc-da50-4428-9081-f33fd56336db)
+![d1](https://github.com/user-attachments/assets/7e0f08ab-69bd-457c-b6bd-286cdf50ddcf)
 
 - Unity Built-in Render Pipeline 으로 제작된 3D 교육용 메타버스 플랫폼입니다.
 - 멀티플레이어 메타버스 환경에서 다양한 기업 혹은 공공기관과 협력하여 어린이, 학생을 대상으로 한 교육용 컨텐츠를 제공합니다.
