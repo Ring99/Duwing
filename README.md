@@ -14,6 +14,7 @@
 - Visual Studio 2022
 - Windows 10
 - 2025.01 ~ 2026.04 (16개월)
+- 개발 5명, 서버 2명, 디자인 1명, 기획 1명
 
 ## 3. 사용기술
 - 디자인 패턴 : Single Tone, Oberver, State Machine
